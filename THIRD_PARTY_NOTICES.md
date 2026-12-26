@@ -1,13 +1,14 @@
-# Third-party skill notices
+# Third-party notices
 
-The following folders contain skills copied from upstream projects. Each contains the upstream MIT license text. Their authors retain copyright; the root repository license does not replace their notices.
+Vendored skills keep their upstream license file in their folder. Refresh them from upstream rather than editing in place.
 
-| Skills | Upstream | License |
+| Folders | Upstream | License / notes |
 | --- | --- | --- |
-| `skills/web-clone` | [Jane-xiaoer/claude-skill-web-clone](https://github.com/Jane-xiaoer/claude-skill-web-clone) | MIT, Copyright (c) 2026 Jane (@xiaoerzhan / 小耳); English translation and portability/privacy edits are noted in the skill README |\n| `skills/ios-code-audit` | [jazzychad/ios-code-audit](https://github.com/jazzychad/ios-code-audit) | MIT, Copyright (c) 2026 jazzychad |
-| `skills/emil-design-eng`, `animate`, `review-animations`, `improve-animations`, `find-animation-opportunities`, `animation-vocabulary`, `write-swift` | [emilkowalski/skills](https://github.com/emilkowalski/skills) | MIT, Copyright (c) 2026 Emil Kowalski |
-| `skills/ponytail`, `ponytail-audit`, `ponytail-review` | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | MIT, Copyright (c) 2026 DietrichGebert |
+| `hallmark` | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | MIT, Copyright (c) 2026 Hallmark contributors. Unit tests (`*.test.mjs`) omitted. |
+| `unslop` | [heydamir/unslop](https://github.com/heydamir/unslop) by Damir Sokolovsky | CC-BY-4.0. Copied unchanged; attribution to the author per the license. |
+| `hairline-create`, `hairline-adopt` | [lucasmarkes/hairline](https://github.com/lucasmarkes/hairline) | MIT. Skills only, not the npm package. |
+| `animate`, `animate-expo`, `animation-performance`, `animation-vocabulary`, `apple-design`, `ask-emil`, `ask-sonner`, `break-ui`, `choreograph`, `emil-design-eng`, `find-animation-opportunities`, `fix-layout-shift`, `gestures`, `improve-animations`, `interrupt-ui`, `learn-taste`, `mobile-native`, `pick-ui-library`, `prototype`, `remove-animations`, `review-animations`, `ui-research`, `write-swift` | [emilkowalski/skills](https://github.com/emilkowalski/skills) | MIT. Copied unchanged. |
+| `ponytail`, `ponytail-audit`, `ponytail-review` | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | MIT, Copyright (c) 2026 DietrichGebert |
+| `web-clone` | [Jane-xiaoer/claude-skill-web-clone](https://github.com/Jane-xiaoer/claude-skill-web-clone) | MIT, Copyright (c) 2026 Jane (@xiaoerzhan). English translation and portability/privacy edits by this repo's owner. |
 
-`skills/native-swift-performance` is the first-party skill developed for this collection, based on Apple documentation and attributed community sources linked in its source index. `skills/i-have-adhd` is a personal workflow skill included at the owner's request. No unrelated personal documents are included.
-
-Apple's exported Xcode skills were consulted during research but are not copied into this repository. The Swift performance skill links to Apple documentation and explains how to use Xcode/Instruments guidance.
+First-party: `native-swift-performance` (based on Apple documentation and attributed community sources in its source index), `ios-code-audit`, `open-ui` (lookup instructions only; the 21ar/open-ui collection has no license and is not copied), `i-have-adhd`, `i-want-to-learn` (personal workflow skills).
